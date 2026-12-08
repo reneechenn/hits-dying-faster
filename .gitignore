@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# Raw data is downloaded by the notebook; don't commit it
+data/*.csv
